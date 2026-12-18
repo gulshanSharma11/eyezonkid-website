@@ -169,6 +169,7 @@ function render(p) {
 <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
 <script type="application/ld+json">${schemaFor(p, body)}</script>
+<script src="/js/ezk-track.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
